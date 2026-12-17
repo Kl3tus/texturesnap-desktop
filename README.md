@@ -1,10 +1,10 @@
 # TextureSnap Studio — Desktop PBR Engine
 
 [![Download Latest Release](https://img.shields.io/badge/Download-TextureSnap.exe_(v1.0.9)-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Kl3tus/texturesnap-desktop/releases/latest)
-[![Google Play](https://img.shields.io/badge/Google_Play-TextureSnap_Android-059669?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.solidtakegames.texturesnap)
+[![Google Play](https://img.shields.io/badge/Google_Play-TextureSnap_Android-059669?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.solidtakegames.pbrtexturesnap)
 [![License](https://img.shields.io/badge/License-Commercial%20%2F%20Closed%20Source-d97706?style=for-the-badge)](https://paypal.me/Kl3tus)
 
-High-performance desktop workstation edition of **TextureSnap: 3D Scanner & PBR**, bringing on-device surface de-lighting, tangent-space normal synthesis, cavity ambient occlusion extraction, ORM channel packing, and dual-axis seamless tiling to Windows game development and 3D modeling environments.
+High-performance desktop workstation edition of **TextureSnap: 3D PBR Scanner**, bringing on-device surface de-lighting, tangent-space normal synthesis, cavity ambient occlusion extraction, ORM channel packing, and dual-axis seamless tiling to Windows game development and 3D modeling environments.
 
 Distributed as a self-contained, standalone native binary. Zero installation, zero Python dependencies, and zero setup required.
 
@@ -80,7 +80,7 @@ TextureSnap provides an unlimited free tier supporting up to 1024×1024 resoluti
 ## 📱 Mobile Companion
 
 Scan textures in the field with your phone camera:  
-👉 **[TextureSnap on Google Play Store](https://play.google.com/store/apps/details?id=com.solidtakegames.texturesnap)**
+👉 **[TextureSnap on Google Play Store](https://play.google.com/store/apps/details?id=com.solidtakegames.pbrtexturesnap)**
 
 ---
 
